@@ -4,6 +4,7 @@
 ##
 
 DeclareProperty( "IsAbelianByFinite", IsGroup );
+DeclareProperty( "IsNilpotentByFinite", IsGroup );
 DeclareProperty( "IsCrystallographic", IsGroup );
 DeclareProperty( "IsBieberbachGroup", IsGroup );
 DeclareProperty( "IsAlmostCrystallographic", IsGroup );
@@ -12,6 +13,8 @@ DeclareProperty( "IsNilpotentByAbelian", IsGroup );
 
 InstallTrueMethod( IsAbelianByFinite, IsGroup and IsAbelian );
 InstallTrueMethod( IsAbelianByFinite, IsGroup and IsFinite );
+InstallTrueMethod( IsNilpotentByFinite, IsNilpotentGroup );
+InstallTrueMethod( IsNilpotentByFinite, IsGroup and IsFinite );
 InstallTrueMethod( IsNilpotentByFinite, IsAbelianByFinite );
 InstallTrueMethod( IsNilpotentByAbelian, IsNilpotentGroup );
 InstallTrueMethod( IsSolvableGroup, IsNilpotentByAbelian );

@@ -180,4 +180,22 @@ gap> Index(G, U);
 infinity
 
 #
+# NilpotentByAbelianNormalSubgroup returns the whole group for example 5
+# and a proper subgroup for example 10. Both should have the property set.
+#
+gap> normals := List( [ 5, 10 ], i ->
+>    NilpotentByAbelianNormalSubgroup( ExamplesOfSomePcpGroups( i ) ) );;
+gap> List( normals, N -> HasIsNilpotentByAbelian( N ) and IsNilpotentByAbelian( N ) );
+[ true, true ]
+
+#
+# The second term of the series should also have the property set, whether
+# the Fitting subgroup has finite index (example 5) or infinite index (10).
+#
+gap> terms := List( [ 5, 10 ], i ->
+>    NilpotentByAbelianByFiniteSeries( ExamplesOfSomePcpGroups( i ) )[2] );;
+gap> List( terms, A -> HasIsNilpotentByAbelian( A ) and IsNilpotentByAbelian( A ) );
+[ true, true ]
+
+#
 gap> STOP_TEST( "bugfix.tst" );
