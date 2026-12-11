@@ -13,6 +13,7 @@ This file describes changes in the GAP package 'polycyclic'.
   this may now produce a PcpGroup where it previously gave a PcGroup or FpGroup)
 - Add `IsAbelianByFinite`, `IsCrystallographic`, `IsBieberbachGroup`,
   `IsAlmostCrystallographic`, `IsAlmostBieberbachGroup`, and `IsNilpotentByAbelian`
+- Implement `RepresentativeAction` and `IsConjugate` for subgroups of pcp-groups
 
 ## 2.19 (2026-12-09)
 
