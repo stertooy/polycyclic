@@ -4,9 +4,9 @@
 ##
 
 DeclareProperty( "IsAbelianByFinite", IsGroup );
-DeclareProperty( "IsNilpotentByFinite", IsGroup );
 DeclareProperty( "IsCrystallographic", IsGroup );
 DeclareProperty( "IsBieberbachGroup", IsGroup );
+DeclareProperty( "IsNilpotentByFinite", IsGroup );
 DeclareProperty( "IsAlmostCrystallographic", IsGroup );
 DeclareProperty( "IsAlmostBieberbachGroup", IsGroup );
 DeclareProperty( "IsNilpotentByAbelian", IsGroup );
