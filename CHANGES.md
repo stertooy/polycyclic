@@ -11,6 +11,8 @@ This file describes changes in the GAP package 'polycyclic'.
 - Support explicit generators in `IsMatrixRepresentation`
 - Extend `SemidirectProduct` to mixed pcp and finite polycyclic groups (note that
   this may now produce a PcpGroup where it previously gave a PcGroup or FpGroup)
+- Add `IsAbelianByFinite`, `IsCrystallographic`, `IsBieberbachGroup`,
+  `IsAlmostCrystallographic`, `IsAlmostBieberbachGroup`, and `IsNilpotentByAbelian`
 
 ## 2.19 (2026-12-09)
 
